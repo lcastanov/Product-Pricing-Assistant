@@ -5,7 +5,7 @@ let costPerUnit = 8.50
 let basePrice = 45.00
 let discountRate = 0.10
 let salesTaxRate = 0.06
-let fixedMonthlyCosts = 5000
+let fixedMonthlyCosts = 3500
 
 
 let discountedPrice = basePrice * (1 - discountRate)
